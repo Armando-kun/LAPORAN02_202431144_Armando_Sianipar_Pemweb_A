@@ -1,0 +1,74 @@
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen HTML5 --> <!-- 202431144 ARMANDO SIANIPAR -->
+<html lang="en"> <!-- Menentukan bahasa utama dokumen -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Mengatur karakter encoding agar mendukung berbagai simbol --> <!-- 202431144 ARMANDO SIANIPAR -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Membuat tampilan responsif di berbagai perangkat -->
+    <title>Laporan Praktikum Web</title> <!-- Judul halaman yang tampil di tab browser -->
+    <link rel="stylesheet" href="style.css"> <!-- Menghubungkan file CSS eksternal --> <!-- 202431144 ARMANDO SIANIPAR -->
+</head>
+
+<body>
+
+    <div class="container"> <!-- Pembungkus utama seluruh konten --> <!-- 202431144 ARMANDO SIANIPAR -->
+        <header> <!-- 202431144 ARMANDO SIANIPAR -->
+            <h1>LAPORAN PRAKTIKUM 2</h1> <!-- Judul utama halaman --> <!-- 202431144 ARMANDO SIANIPAR -->
+            <h2>Armando Sianipar | 202431144</h2> <!-- Identitas pembuat -->
+        </header> <!-- 202431144 ARMANDO SIANIPAR -->
+
+        <div class="switch-container"> <!-- Area untuk tombol pengubah mode tampilan --> <!-- 202431144 ARMANDO SIANIPAR -->
+            <span class="switch-label" id="switchLabel">Mode Rapih</span> <!-- Label yang berubah sesuai mode -->
+            <label class="switch"> <!-- Elemen toggle switch --> <!-- 202431144 ARMANDO SIANIPAR -->
+                <input type="checkbox" id="styleToggle"> <!-- Checkbox untuk mengubah gaya (via JS) -->
+                <span class="slider"></span> <!-- Tampilan visual slider toggle --> <!-- 202431144 ARMANDO SIANIPAR -->
+            </label> <!-- 202431144 ARMANDO SIANIPAR -->
+        </div>
+
+        <div class="main-layout"> <!-- Pembungkus utama antara konten dan sidebar --> <!-- 202431144 ARMANDO SIANIPAR -->
+
+            <main class="content-area"> <!-- Area utama berisi teks dan penjelasan --> <!-- 202431144 ARMANDO SIANIPAR -->
+                
+                <section class="content-section"> <!-- Bagian A --> <!-- 202431144 ARMANDO SIANIPAR -->
+                    <h3>A. Mengapa menggunakan CSS dan JavaScript dalam pemrograman web modern?</h3> <!-- 202431144 ARMANDO SIANIPAR -->
+                    <p>
+                        CSS dan JavaScript merupakan dua elemen penting yang menjadikan website modern tidak hanya berfungsi dengan baik, tetapi juga menarik dan interaktif. CSS digunakan untuk mengatur tampilan visual halaman web, seperti warna, tata letak, ukuran teks, jarak antar elemen, hingga efek animasi. Dengan memisahkan tampilan dari struktur HTML, kode menjadi lebih rapi, mudah diperbarui, dan konsisten di seluruh halaman. CSS juga mendukung desain modern seperti grid dan flexbox, serta memungkinkan tampilan yang responsif di berbagai perangkat melalui media queries.
+                    </p>
+                    <p>
+                        Sementara itu, JavaScript berfungsi untuk memberikan interaksi dan dinamika pada halaman web. Jika HTML membentuk struktur dan CSS menentukan gaya, maka JavaScript mengatur perilaku halaman, seperti memvalidasi formulir, menampilkan pesan interaktif, membuat slider gambar, hingga mengubah konten tanpa memuat ulang halaman. JavaScript juga menjadi dasar bagi teknologi web modern seperti AJAX serta framework populer seperti React, Vue, dan Angular yang memungkinkan pengembangan aplikasi web yang cepat, dinamis, dan responsif. Kombinasi antara HTML, CSS, dan JavaScript inilah yang menjadi fondasi utama dalam pengembangan web modern.
+                    </p>
+                </section> <!-- 202431144 ARMANDO SIANIPAR -->
+
+                <section class="content-section"> <!-- Bagian B --> <!-- 202431144 ARMANDO SIANIPAR -->
+                    <h3>B. Jelaskan konsep dan tujuan utama dari Responsive Web Design (RWD)!</h3> <!-- 202431144 ARMANDO SIANIPAR -->
+                    <p>
+                        Responsive Web Design (RWD) adalah pendekatan desain yang memungkinkan tampilan website menyesuaikan secara otomatis dengan berbagai ukuran layar, mulai dari komputer desktop hingga smartphone. Tujuannya adalah agar pengguna dapat mengakses situs dengan nyaman tanpa perlu memperbesar atau menggulir layar secara berlebihan. 
+                    </p>
+                    <p>
+                        Konsep utama RWD berfokus pada tiga hal penting, yaitu penggunaan tata letak yang fleksibel, gambar yang dapat menyesuaikan ukuran layar, dan penerapan media queries yang mengubah gaya tampilan sesuai dengan lebar layar perangkat. Dengan menerapkan RWD, pengalaman pengguna menjadi lebih baik dan konsisten di berbagai perangkat. Selain meningkatkan kenyamanan, desain responsif juga efisien karena tidak memerlukan versi terpisah untuk desktop dan mobile. Google pun merekomendasikan desain responsif karena mendukung optimasi mesin pencari (SEO) dan menjadi standar utama desain web modern.
+                    </p>
+                </section> <!-- 202431144 ARMANDO SIANIPAR -->
+
+                <section class="content-section"> <!-- Bagian C --> <!-- 202431144 ARMANDO SIANIPAR -->
+                    <h3>C. Bagaimana kombinasi CSS, JavaScript, dan prinsip RWD dapat menghasilkan tampilan web yang interaktif sekaligus adaptif?</h3>
+                    <p>
+                        Ketika CSS, JavaScript, dan prinsip RWD digunakan secara bersamaan, hasilnya adalah tampilan web yang menarik, interaktif, dan mudah beradaptasi di berbagai perangkat. CSS mengatur aspek visual seperti tata letak, warna, dan animasi agar tampilan tetap rapi dan estetis. JavaScript menambahkan interaksi yang membuat halaman menjadi dinamis, seperti navigasi interaktif, efek transisi, atau fitur “add to cart” tanpa perlu memuat ulang halaman. Prinsip RWD memastikan semua elemen tersebut tetap proporsional dan nyaman diakses, baik di layar besar maupun kecil.
+                    </p>
+                    <p>
+                        Sebagai contoh, pada situs e-commerce modern, produk yang ditampilkan dalam empat kolom di layar desktop akan otomatis berubah menjadi satu kolom di layar ponsel agar lebih mudah dibaca. CSS mengatur tampilan layout, JavaScript mengelola fungsi interaktif seperti pop-up keranjang belanja, sedangkan prinsip RWD memastikan seluruh elemen tetap responsif di berbagai ukuran layar. Kombinasi ketiganya menciptakan pengalaman pengguna yang menarik, efisien, dan responsif, yang menjadi ciri khas utama dari website modern saat ini.
+                    </p>
+                </section> <!-- 202431144 ARMANDO SIANIPAR -->
+
+            </main> <!-- 202431144 ARMANDO SIANIPAR -->
+
+            <aside class="sidebar-image"> <!-- Area samping untuk gambar pendukung --> <!-- 202431144 ARMANDO SIANIPAR -->
+                <img src="foto profil.png" alt="Placeholder gambar untuk RWD">
+                <p><small>Armando Sianipar 202431144</small></p> <!-- 202431144 ARMANDO SIANIPAR -->
+            </aside> <!-- 202431144 ARMANDO SIANIPAR -->
+
+        </div> <!-- 202431144 ARMANDO SIANIPAR -->
+    </div>
+
+    <script src="script.js"></script> <!-- Menghubungkan file JavaScript eksternal -->
+
+</body>
+</html> <!-- 202431144 ARMANDO SIANIPAR -->

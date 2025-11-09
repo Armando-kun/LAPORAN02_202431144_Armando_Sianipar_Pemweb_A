@@ -1,0 +1,267 @@
+/* VARIABEL DASAR GLOBAL */ 
+:root { /* 202431144 ARMANDO SIANIPAR */
+    --warna-latar: #f4f7f6; /* Warna latar belakang halaman */ /* 202431144 ARMANDO SIANIPAR */
+    --warna-teks: #333; /* Warna utama untuk teks */
+    --warna-primer: #007bff; /* Warna biru sebagai warna tema utama */
+    --warna-header: #2c3e50; /* Warna khusus untuk elemen header */
+    --warna-putih: #ffffff; /* Warna putih umum */
+    --font-utama: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /* Font sistem modern */
+    --transisi-cepat: all 0.3s ease; /* Efek transisi lembut untuk perubahan elemen */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* GAYA DASAR HALAMAN */ /* 202431144 ARMANDO SIANIPAR */
+body {
+    font-family: var(--font-utama); /* Menggunakan font utama */ /* 202431144 ARMANDO SIANIPAR */
+    margin: 0; /* 202431144 ARMANDO SIANIPAR */
+    padding: 0;
+    background-color: var(--warna-latar); /* Warna latar halaman */ /* 202431144 ARMANDO SIANIPAR */
+    color: var(--warna-teks); /* Warna teks utama */
+    line-height: 1.6; /* Jarak antar baris teks */
+    transition: var(--transisi-cepat); /* Efek transisi saat berganti mode */
+}
+
+/* KONTAINER UTAMA */
+.container {
+    max-width: 1200px; /* Lebar maksimal konten */ /* 202431144 ARMANDO SIANIPAR */
+    margin: 20px auto; /* Tengah secara horizontal */ /* 202431144 ARMANDO SIANIPAR */
+    padding: 20px;
+    background-color: var(--warna-putih); /* Latar belakang putih */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Bayangan lembut */
+    border-radius: 8px; /* Sudut melengkung */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* BAGIAN HEADER */ /* 202431144 ARMANDO SIANIPAR */
+header {
+    text-align: center; /* Teks di tengah */ /* 202431144 ARMANDO SIANIPAR */
+    border-bottom: 2px solid #eee; /* Garis bawah pemisah */ /* 202431144 ARMANDO SIANIPAR */
+    padding-bottom: 20px;
+    margin-bottom: 30px; /* 202431144 ARMANDO SIANIPAR */
+}
+
+h1 {
+    color: var(--warna-header); /* Warna teks utama header */ /* 202431144 ARMANDO SIANIPAR */
+    margin: 0;
+}
+
+h2 {
+    color: #555; /* Warna teks sekunder */ /* 202431144 ARMANDO SIANIPAR */
+    font-weight: 400;
+    margin: 5px 0 0 0; /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* JUDUL BAGIAN (H3) */
+h3 {
+    color: var(--warna-primer); /* 202431144 ARMANDO SIANIPAR */
+    border-bottom: 2px solid var(--warna-primer); /* Garis bawah biru */
+    padding-bottom: 5px;
+    margin-top: 40px; /* 202431144 ARMANDO SIANIPAR */
+    cursor: pointer; /* Menunjukkan bisa diklik */
+    transition: var(--transisi-cepat); /* 202431144 ARMANDO SIANIPAR */
+}
+
+h3:hover {
+    opacity: 0.7; /* Efek transparansi saat hover */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* TEKS PARAGRAF */
+p {
+    margin-bottom: 20px; /* 202431144 ARMANDO SIANIPAR */
+    transition: all 0.5s ease-out; /* Efek transisi saat disembunyikan/ditampilkan */
+    overflow: hidden; /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* TATA LETAK UTAMA */
+.main-layout {
+    display: flex; /* Menggunakan flexbox */ /* 202431144 ARMANDO SIANIPAR */
+    flex-direction: column; /* Default: vertikal */
+    gap: 2rem; /* Jarak antar bagian */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+.content-area {
+    flex: 2; /* Area utama lebih lebar */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+.sidebar-image {
+    flex: 1;
+    text-align: center; /* Pusatkan gambar */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+.sidebar-image img {
+    max-width: 100%; /* 202431144 ARMANDO SIANIPAR */
+    height: auto; /* 202431144 ARMANDO SIANIPAR */
+    border-radius: 8px; /* Sudut membulat */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan halus */
+}
+
+/* TOMBOL PENGGANTI MODE */ /* 202431144 ARMANDO SIANIPAR */
+.switch-container {
+    display: flex; /* 202431144 ARMANDO SIANIPAR */
+    align-items: center;
+    justify-content: center; /* 202431144 ARMANDO SIANIPAR */
+    gap: 10px;
+    margin: 20px auto; /* 202431144 ARMANDO SIANIPAR */
+}
+
+.switch-label {
+    font-weight: bold; /* 202431144 ARMANDO SIANIPAR */
+    color: var(--warna-header); /* 202431144 ARMANDO SIANIPAR */
+    font-size: 1rem; /* 202431144 ARMANDO SIANIPAR */
+}
+
+.switch {
+    position: relative;
+    display: inline-block; /* 202431144 ARMANDO SIANIPAR */
+    width: 60px; /* 202431144 ARMANDO SIANIPAR */
+    height: 34px; /* Ukuran toggle switch */
+}
+
+/* Sembunyikan checkbox bawaan */
+.switch input {
+    opacity: 0; /* 202431144 ARMANDO SIANIPAR */
+    width: 0; /* 202431144 ARMANDO SIANIPAR */
+    height: 0;
+}
+
+/* Tampilan dasar slider */ /* 202431144 ARMANDO SIANIPAR */
+.slider {
+    position: absolute; /* 202431144 ARMANDO SIANIPAR */
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0; /* 202431144 ARMANDO SIANIPAR */
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px; /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* Bulatan di dalam toggle */
+.slider:before {
+    position: absolute; /* 202431144 ARMANDO SIANIPAR */
+    content: "";
+    height: 26px; /* 202431144 ARMANDO SIANIPAR */
+    width: 26px;
+    left: 4px; /* 202431144 ARMANDO SIANIPAR */
+    bottom: 4px; /* 202431144 ARMANDO SIANIPAR */
+    background-color: white;
+    transition: 0.4s; /* 202431144 ARMANDO SIANIPAR */
+    border-radius: 50%;
+}
+
+/* Saat checkbox aktif (ON) */
+input:checked + .slider {
+    background-color: var(--warna-primer); /* 202431144 ARMANDO SIANIPAR */
+}
+
+input:checked + .slider:before { /* 202431144 ARMANDO SIANIPAR */
+    transform: translateX(26px); /* Geser bulatan ke kanan */
+}
+
+/* MODE BERANTAKAN (FUN MODE) */
+body.berantakan { /* 202431144 ARMANDO SIANIPAR */
+    background-color: #ff00ff; /* Latar ungu terang */
+    color: #00ff00; /* Teks hijau neon */
+    font-family: "Comic Sans MS", cursive, sans-serif; /* Font lucu */
+}
+
+body.berantakan .container {
+    background-color: #ffff00; /* Latar kuning cerah */
+    box-shadow: none;
+    transform: rotate(2deg); /* Efek miring */ /* 202431144 ARMANDO SIANIPAR */
+}
+
+body.berantakan h1 { /* 202431144 ARMANDO SIANIPAR */
+    color: #ff0000;
+    font-size: 5rem; /* Ukuran besar */
+    transform: skew(-10deg); /* Miringkan teks */
+}
+
+body.berantakan h2 { /* 202431144 ARMANDO SIANIPAR */
+    color: #0000ff;
+    font-size: 0.8rem; /* 202431144 ARMANDO SIANIPAR */
+}
+
+body.berantakan h3 { /* 202431144 ARMANDO SIANIPAR */
+    color: #ff0000;
+    border-color: #0000ff;
+    transform: translateX(20px);
+}
+
+body.berantakan p {
+    font-size: 1.5rem; /* 202431144 ARMANDO SIANIPAR */
+    line-height: 1;
+    text-align: right;
+    color: #00008b; /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* Mengubah tata letak menjadi terbalik */
+body.berantakan .main-layout { /* 202431144 ARMANDO SIANIPAR */
+    flex-direction: column-reverse; /* 202431144 ARMANDO SIANIPAR */
+    align-items: center;
+    gap: 1rem; /* 202431144 ARMANDO SIANIPAR */
+}
+
+/* Gambar berputar dan abu-abu */
+body.berantakan .sidebar-image { /* 202431144 ARMANDO SIANIPAR */
+    max-width: 300px;
+    margin: 0 auto; /* 202431144 ARMANDO SIANIPAR */
+    position: relative;
+    z-index: 1; /* 202431144 ARMANDO SIANIPAR */
+    transform: rotate(-5deg);
+}
+
+body.berantakan .sidebar-image img {
+    max-width: 80%; /* 202431144 ARMANDO SIANIPAR */
+    height: auto;
+    display: block;
+    margin: 20px auto 0 auto; /* 202431144 ARMANDO SIANIPAR */
+    filter: grayscale(100%);
+    transform: rotate(180deg); /* 202431144 ARMANDO SIANIPAR */
+}
+
+body.berantakan input:checked + .slider { /* 202431144 ARMANDO SIANIPAR */
+    background-color: #ff4500; /* Warna oranye untuk toggle aktif */
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tampilan untuk tablet */
+@media (min-width: 600px) and (max-width: 1023px) {
+    .container {
+        padding: 30px; /* 202431144 ARMANDO SIANIPAR */
+    }
+
+    .main-layout {
+        flex-direction: column-reverse; /* Gambar di bawah teks */
+    }
+}
+
+/* Tampilan untuk desktop */ /* 202431144 ARMANDO SIANIPAR */
+@media (min-width: 1024px) {
+    .main-layout {
+        flex-direction: row; /* Teks dan gambar sejajar */
+    }
+
+    .sidebar-image {
+        position: sticky; /* 202431144 ARMANDO SIANIPAR */
+        top: 20px;
+        align-self: flex-start; /* 202431144 ARMANDO SIANIPAR */
+    }
+}
+
+/* Tampilan untuk ponsel */
+@media (max-width: 599px) { /* 202431144 ARMANDO SIANIPAR */
+    .container {
+        margin: 10px; /* 202431144 ARMANDO SIANIPAR */
+        padding: 15px;
+    }
+
+    body {
+        font-size: 18px; /* Ukuran teks lebih besar untuk layar kecil */
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.1rem; /* 202431144 ARMANDO SIANIPAR */
+    }
+}
